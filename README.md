@@ -12,10 +12,15 @@
 ---
 
 ### 🌐 Connect with me
-<p align="left"><a href="https://twitter.com/smrititrip3382" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a><a href="https://www.linkedin.com/in/smriti-tripathi-0778a12b2/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a><a href="https://www.instagram.com/basic_std9/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a><a href="https://medium.com/@smrititripathi809" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium" height="30" width="40" /></a></p>
+- **Twitter / X:** [smrititrip3382](https://twitter.com/smrititrip3382)
+- **LinkedIn:** [smriti-tripathi-0778a12b2](https://www.linkedin.com/in/smriti-tripathi-0778a12b2/)
+- **Instagram:** [basic_std9](https://www.instagram.com/basic_std9/)
+- **Medium:** [@smrititripathi809](https://medium.com/@smrititripathi809)
 
 ### 💻 Coding Platforms
-<p align="left"><a href="https://www.hackerrank.com/profile/smrititripathi21" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" /></a><a href="https://codeforces.com/profile/smrititripathi" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces" height="30" width="40" /></a><a href="https://leetcode.com/u/smriti3382/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a></p>
+- **HackerRank:** [smrititripathi21](https://www.hackerrank.com/profile/smrititripathi21)
+- **Codeforces:** [smrititripathi](https://codeforces.com/profile/smrititripathi)
+- **LeetCode:** [smriti3382](https://leetcode.com/u/smriti3382/)
 
 ---
 
